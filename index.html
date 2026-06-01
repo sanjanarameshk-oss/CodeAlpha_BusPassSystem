@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Bus Pass System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Cloud-Based Bus Pass System</h1>
+
+    <form id="passForm">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Age:</label>
+        <input type="number" id="age" required>
+
+        <label>Mobile Number:</label>
+        <input type="text" id="mobile" required>
+
+        <label>Route:</label>
+        <select id="route">
+            <option value="100">City Route - ₹100</option>
+            <option value="200">District Route - ₹200</option>
+            <option value="300">State Route - ₹300</option>
+        </select>
+
+        <button type="button" onclick="generatePass()">Generate Pass</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
